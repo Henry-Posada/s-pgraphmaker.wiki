@@ -28,7 +28,7 @@ At the bottom there is a Series Y drop down and this will allow us to select wha
 
 So you might notice that the graph doesn't have a name. We can fix that. In the same screen the first row of text boxes is where that will take place. I'll give my graph a title so you can see.
 
-x
+![](https://files.cloudgunk.com/33349//OriginalMedium)
 
 ### Saving your graph
 
