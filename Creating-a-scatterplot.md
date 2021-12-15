@@ -32,7 +32,7 @@ So you might notice that the graph doesn't have a name and the X and Y axis' are
 
 We can also mess with the scaling of the X and Y axis.
 
-x
+![](https://files.cloudgunk.com/33350//OriginalMedium)
 
 See how some of the points are missing when I change the scale of the X axis, keep that in mind when you are working on your own. They haven't gone anywhere they are just hidden do to the scale.
 
