@@ -1,6 +1,6 @@
 To get the project started, we would recommend installing the most recent version of Java as well as visual studio code and any necessary tools to be able to work with Java in Visual Studio Code. Next you will likely need to download a file to allow Junit testing and to edit the settings.json file to get it to work, we recommend the video [here](https://www.youtube.com/watch?v=60yrTfVdFwo&ab_channel=software_technology).
 
-To run the Data tests in the file Test_Data you will need to follow the instructions at the top comment above the class declaration in the aforementioned file as the file location for the necessary data file may be different than the working directory and you will need to put a test file in that other location in addition to the working directory. In that case take the "Data.csv" of the project and copy that file to the necessary directory.
+To run the Data tests in the file Test_Data you will need to follow the instructions at the top comment above the class declaration in the aforementioned file as the file location for the necessary data file may be different than the working directory and you will need to put a test file in that other location in addition to the working directory. In that case take the "Data.csv" of the project and copy that file to the necessary directory. If this is giving an issue try an absolute url to the data file.
 
 A data file MUST follow this format
 1. Be a csv.
